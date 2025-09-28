@@ -1,0 +1,7 @@
+- Import `ELEMENTS` and `KNOWN_RECIPES`.
+- Include logic for:
+- Rendering elements and slots
+- Drag & drop handling
+- Mixing engine and heuristic generation
+- Logging and discovered substances
+- Hint system and optional AI suggestions
